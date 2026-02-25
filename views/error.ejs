@@ -1,7 +1,94 @@
 <% layout("./layouts/boilerplate") %>
 
-<div class="row mt-3">
-    <div class="alert alert-danger col-6 offset-3" role="alert">
-        <p class="alert-heading"><%= message%></p>
+<style>
+/* =====================================
+   MODERN ERROR PAGE DESIGN
+===================================== */
+
+.error-wrapper {
+  min-height: 70vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem;
+}
+
+.error-card {
+  background: #ffffff;
+  padding: 2.5rem;
+  border-radius: 18px;
+  max-width: 520px;
+  width: 100%;
+  text-align: center;
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.08);
+  animation: fadeInUp 0.4s ease;
+  border-top: 4px solid #fe424d;
+}
+
+.error-icon {
+  font-size: 3rem;
+  color: #fe424d;
+  margin-bottom: 1rem;
+}
+
+.error-card h2 {
+  font-weight: 600;
+  margin-bottom: 1rem;
+}
+
+.error-message {
+  color: #555;
+  font-size: 1rem;
+  margin-bottom: 1.8rem;
+}
+
+.error-btn {
+  display: inline-block;
+  padding: 0.6rem 1.5rem;
+  background-color: #fe424d;
+  color: white;
+  border-radius: 50px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+  font-weight: 500;
+}
+
+.error-btn:hover {
+  background-color: #e63946;
+  transform: translateY(-2px);
+  box-shadow: 0 8px 20px rgba(254,66,77,0.3);
+}
+
+/* Animation */
+@keyframes fadeInUp {
+  from {
+    opacity: 0;
+    transform: translateY(20px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+
+
+<div class="error-wrapper">
+  <div class="error-card">
+    
+    <div class="error-icon">
+      <i class="fa-solid fa-circle-exclamation"></i>
     </div>
+
+    <h2>Something went wrong</h2>
+
+    <p class="error-message">
+      <%= message %>
+    </p>
+
+    <a href="/listings" class="error-btn">
+      Go Back to Explore
+    </a>
+
+  </div>
 </div>

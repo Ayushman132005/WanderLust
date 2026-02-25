@@ -1,14 +1,139 @@
-<footer>
-    <div class="f-info">
-        <div class="f-info-socials">
-            <i class="fa-brands fa-square-facebook"></i>
-            <i class="fa-brands fa-square-instagram"></i>
-            <i class="fa-brands fa-square-linkedin"></i>
+<style>
+/* =====================================
+   PREMIUM FOOTER DESIGN
+===================================== */
+
+.footer {
+  background: #f8f9fa;
+  padding: 3rem 1.5rem 1.5rem 1.5rem;
+  margin-top: 4rem;
+  border-top: 1px solid #eaeaea;
+}
+
+.footer-container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Top section */
+.footer-top {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 2rem;
+  margin-bottom: 2rem;
+}
+
+/* Brand */
+.footer-brand h3 {
+  font-weight: 600;
+  margin-bottom: 0.5rem;
+}
+
+.footer-brand p {
+  color: #666;
+  font-size: 0.9rem;
+}
+
+/* Links */
+.footer-links h5 {
+  font-size: 1rem;
+  margin-bottom: 0.8rem;
+  font-weight: 600;
+}
+
+.footer-links a {
+  display: block;
+  text-decoration: none;
+  color: #444;
+  font-size: 0.9rem;
+  margin-bottom: 0.5rem;
+  transition: color 0.3s ease;
+}
+
+.footer-links a:hover {
+  color: #fe424d;
+}
+
+/* Social Icons */
+.footer-socials {
+  display: flex;
+  gap: 1rem;
+  margin-top: 1rem;
+}
+
+.footer-socials i {
+  font-size: 1.4rem;
+  color: #444;
+  transition: all 0.3s ease;
+  cursor: pointer;
+}
+
+.footer-socials i:hover {
+  color: #fe424d;
+  transform: translateY(-3px);
+}
+
+/* Bottom bar */
+.footer-bottom {
+  border-top: 1px solid #e5e5e5;
+  padding-top: 1rem;
+  text-align: center;
+  font-size: 0.85rem;
+  color: #777;
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+  .footer-top {
+    flex-direction: column;
+  }
+}
+</style>
+
+
+<footer class="footer">
+  <div class="footer-container">
+
+    <!-- Top Section -->
+    <div class="footer-top">
+
+      <!-- Brand -->
+      <div class="footer-brand">
+        <h3>WanderLust</h3>
+        <p>Discover unique stays and unforgettable experiences around the world.</p>
+
+        <div class="footer-socials">
+          <i class="fa-brands fa-square-facebook"></i>
+          <i class="fa-brands fa-square-instagram"></i>
+          <i class="fa-brands fa-square-linkedin"></i>
         </div>
-        <div class="f-info-brand">&copy; WanderLust Private Limited</div>
-        <div class="f-info-links">
-            <a href="/privacy">Privacy</a>
-            <a href="/terms">Terms</a>
-        </div>
+      </div>
+
+      <!-- Company Links -->
+      <div class="footer-links">
+        <h5>Company</h5>
+        <a href="/listings">Explore</a>
+        <a href="/listings/new">Airbnb your home</a>
+        <a href="/privacy">Privacy Policy</a>
+        <a href="/terms">Terms & Conditions</a>
+      </div>
+
+      <!-- Support -->
+      <div class="footer-links">
+        <h5>Support</h5>
+        <a href="#">Help Center</a>
+        <a href="#">Safety Information</a>
+        <a href="#">Cancellation Options</a>
+        <a href="#">Contact Us</a>
+      </div>
+
     </div>
+
+    <!-- Bottom -->
+    <div class="footer-bottom">
+      © <script>document.write(new Date().getFullYear())</script> WanderLust Private Limited. All rights reserved.
+    </div>
+
+  </div>
 </footer>

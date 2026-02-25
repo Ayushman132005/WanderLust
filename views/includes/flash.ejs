@@ -1,13 +1,85 @@
+<style>
+/* =====================================
+   MODERN FLASH ALERT DESIGN
+===================================== */
+
+.flash-wrapper {
+  display: flex;
+  justify-content: center;
+  margin-top: 1.5rem;
+  padding: 0 1rem;
+}
+
+.flash-alert {
+  width: 100%;
+  max-width: 500px;
+  padding: 1rem 1.2rem;
+  border-radius: 14px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  animation: slideDown 0.4s ease;
+  box-shadow: 0 10px 25px rgba(0,0,0,0.05);
+}
+
+.flash-success {
+  background-color: #e6f9f0;
+  color: #1a7f5a;
+  border: 1px solid #b6f2d8;
+}
+
+.flash-error {
+  background-color: #fdeaea;
+  color: #b42318;
+  border: 1px solid #f5c2c7;
+}
+
+.flash-alert button {
+  background: transparent;
+  border: none;
+  font-size: 1.2rem;
+  cursor: pointer;
+  opacity: 0.6;
+  transition: opacity 0.2s ease;
+}
+
+.flash-alert button:hover {
+  opacity: 1;
+}
+
+/* Animation */
+@keyframes slideDown {
+  from {
+    opacity: 0;
+    transform: translateY(-15px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+</style>
+
+
 <% if(success && success.length) { %>
-    <div class="alert alert-success alert-dismissible fade show col-6 offset-3" role="alert">
-        <%= success %> 
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="close"></button>
+  <div class="flash-wrapper">
+    <div class="flash-alert flash-success">
+      <span><%= success %></span>
+      <button onclick="this.parentElement.parentElement.remove()">
+        &times;
+      </button>
     </div>
-<% } %> 
+  </div>
+<% } %>
+
 
 <% if(error && error.length) { %>
-    <div class="alert alert-danger alert-dismissible fade show col-6 offset-3" role="alert">
-        <%= error %> 
-        <button type="button" class="btn-close" data-bs-dismiss="alert" aria-label="close"></button>
+  <div class="flash-wrapper">
+    <div class="flash-alert flash-error">
+      <span><%= error %></span>
+      <button onclick="this.parentElement.parentElement.remove()">
+        &times;
+      </button>
     </div>
-<% } %> 
+  </div>
+<% } %>
